@@ -1,0 +1,110 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  color: #1B0A42;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+}
+
+.logo {
+  font-family: 'Montserrat', sans-serif;
+  font-style: normal;
+  font-weight: bold;
+  font-size: 30px;
+  line-height: 48px;
+  letter-spacing: -0.02em;
+  color: #0A1B32;
+}
+
+.logo-dot {
+  color: #A3DC00;
+}
+
+
+nav a:hover {
+  color: #A3DC00;
+}
+
+/* Sign Up Button in Nav */
+nav .main-btn {
+  padding: 10px 20px;
+  background-color: #A3DC00;
+  border-radius: 6px;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+}
+
+nav .main-btn:hover {
+  background-color: #88b800;
+  cursor: pointer;
+}
+
+/* Hero Section */
+section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 100px 80px;
+  gap: 40px;
+}
+
+.main-title {
+  max-width: 495px;
+  font-family: 'Ramaraja', serif;
+  font-weight: normal;
+  font-size: 72px;
+  line-height: 76px;
+  letter-spacing: 0.02em;
+  color: #1B0A42;
+  margin-bottom: 20px;
+}
+
+.main-info {
+  max-width: 583px;
+  font-size: 20px;
+  line-height: 32px;
+  letter-spacing: 0.02em;
+  color: #9A9A9A;
+  margin-bottom: 40px;
+}
+
+.main-btn {
+  display: inline-block;
+  width: auto;
+  padding: 15px 30px;
+  background-color: #A3DC00;
+  border-radius: 6px;
+  font-family: 'Roboto', sans-serif;
+  font-weight: bold;
+  font-size: 16px;
+  line-height: 24px;
+  text-align: center;
+  letter-spacing: 0.02em;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.main-btn:hover {
+  background-color: #88b800;
+}
+
+/* Hero Image */
+section img {
+  max-width: 756px;
+  width: 100%;
+}
